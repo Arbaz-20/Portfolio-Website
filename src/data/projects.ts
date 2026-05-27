@@ -27,6 +27,7 @@ export const projects: Project[] = [
       "JWT",
       "Docker Compose",
     ],
+    github: "https://github.com/Arbaz-20/Medium-Clone-Microservices-Springboot",
     highlights: [
       "Gateway validates JWT and injects X-User-* headers consumed by a shared common-lib auth filter",
       "Topic exchange medium.events fans out user.registered, article.published, comment.created, etc. to decoupled consumers",
@@ -51,6 +52,7 @@ export const projects: Project[] = [
       "Docker Compose",
       "GitHub Actions",
     ],
+    github: "https://github.com/Arbaz-20/Ecommerce-Jest-Testing",
     highlights: [
       "Multi-project Jest config: mocked-DB unit tests, real-DB integration tests, and cross-service E2E checkout + refund flows",
       "Interface-first SOA modules (routes → controller → service → repository) with constructor DI for trivial mocking",
