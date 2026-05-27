@@ -11,6 +11,55 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Medium Clone — Spring Boot Microservices",
+    period: "2025",
+    description:
+      "Full Medium-style backend built as 8 Spring Boot microservices behind a Spring Cloud Gateway, with Eureka discovery, RabbitMQ event bus, and a Postgres-per-service data model.",
+    tech: [
+      "Java 17",
+      "Spring Boot 3.2",
+      "Spring Cloud Gateway",
+      "Eureka",
+      "Hibernate/JPA",
+      "PostgreSQL",
+      "RabbitMQ",
+      "Redis",
+      "JWT",
+      "Docker Compose",
+    ],
+    highlights: [
+      "Gateway validates JWT and injects X-User-* headers consumed by a shared common-lib auth filter",
+      "Topic exchange medium.events fans out user.registered, article.published, comment.created, etc. to decoupled consumers",
+      "Per-service Postgres (6 DBs), denormalized feed service, trending score scheduler, MailHog-backed notification service",
+      "Postman collection + Swagger UI per service; full stack boots with a single docker compose up",
+    ],
+    accent: "from-rose-500 via-red-500 to-orange-500",
+  },
+  {
+    title: "Ecommerce SOA — Jest Testing Framework",
+    period: "2025",
+    description:
+      "Production-grade SOA ecommerce backend in Node.js + TypeScript built to showcase a complete multi-layer Jest test pyramid — unit, integration, and end-to-end flows.",
+    tech: [
+      "Node.js 20",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "Redis",
+      "Jest",
+      "Supertest",
+      "Docker Compose",
+      "GitHub Actions",
+    ],
+    highlights: [
+      "Multi-project Jest config: mocked-DB unit tests, real-DB integration tests, and cross-service E2E checkout + refund flows",
+      "Interface-first SOA modules (routes → controller → service → repository) with constructor DI for trivial mocking",
+      "Order finite state machine with stock reservation/release and a pluggable payment gateway simulator",
+      "Coverage gates (80% lines/statements, 75% functions, 70% branches) enforced in a 3-job GitHub Actions pipeline",
+    ],
+    accent: "from-lime-500 via-green-500 to-emerald-500",
+  },
+  {
     title: "Ecommerce Backend",
     period: "2024",
     description:
